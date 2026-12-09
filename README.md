@@ -1,6 +1,14 @@
 # Pavel Hu — Here, then gone.
 
-Documentary photography portfolio. 62 photographs, four chapters.
+Documentary photography portfolio. 102 photographs in the complete index.
+The Selected page presents three focused stories with 21 photographs in total:
+
+- A Country, Carried: ROC traditions in America (8 photographs)
+- On the Line: a nighttime picket outside Encore Boston Harbor (7 photographs)
+- Between Stops: an essay across railway journeys (6 photographs)
+
+The landing page uses one cover per story. Each story opens into its own ordered
+photographic sequence; the index retains every photograph and collection filters.
 
 Website: https://pavelllam.github.io/
 Repository: https://github.com/Pavelllam/pavelllam.github.io
