@@ -17,10 +17,10 @@
       intro: 'In a Boston meeting room, Republic of China flags hang beside American flags. Beneath them, people settle into chairs, open blue folders, and sing together. A Double Tenth gathering becomes a way of keeping time across an ocean. Here, inheritance takes the shape of small gestures: a page held open, a voice joining another, a familiar symbol given a place in American life. Kept in use, these traditions remain within reach of whoever comes next. The portraits stay on the walls. The song passes from voice to voice. Outside, a flag returns to the street.'
     },
     line: {
-      title: 'On the Line', subject: 'A nighttime picket / Encore Boston Harbor', cover: 61,
+      title: 'On the Line', subject: 'Casino workers on strike / Encore Boston Harbor', cover: 61,
       sequence: [53,61,48,51,56,62,60],
-      deck: 'The hotel writes its name in light. The workers write by hand.',
-      intro: 'Outside Encore Boston Harbor, a white placard rises above the crosswalk. “Our team deserves five stars.” Tonight the stars are for the people on strike. A voice carries across the road through a megaphone. A drumstick blurs above a blue drum. Headlights sweep the length of the picket line. When the drummers sit down, a handwritten sign at the curb leaves the next beat to a passing driver.'
+      deck: 'The casino writes its name in light. The workers write by hand.',
+      intro: 'In September 2026, workers at Encore Boston Harbor in Everett, Massachusetts, went on strike for higher pay and to protect their jobs and health benefits. Outside the casino after dark, a white placard rises above the crosswalk. “Our team deserves five stars.” A voice carries across the road through a megaphone. A drumstick blurs above a blue drum. Headlights sweep the length of the picket line. When the drummers sit down, a handwritten sign at the curb leaves the next beat to a passing driver.'
     },
     transit: {
       title: 'Between Stops', subject: 'An essay across railway journeys', cover: 29,
