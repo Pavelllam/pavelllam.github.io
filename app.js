@@ -11,10 +11,10 @@
   };
   const stories = {
     roc: {
-      title: 'A Country, Carried', subject: 'ROC traditions carried forward in America', cover: 78,
+      title: 'A Country, Carried', subject: 'Double Tenth 2026 / KMT Boston Branch', cover: 78,
       sequence: [63,70,67,78,80,89,91,101],
       deck: 'An ocean away, a history is still being lived.',
-      intro: 'In a Boston meeting room, Republic of China flags hang beside American flags. Beneath them, people settle into chairs, open blue folders, and sing together. A Double Tenth gathering becomes a way of keeping time across an ocean. Here, inheritance takes the shape of small gestures: a page held open, a voice joining another, a familiar symbol given a place in American life. Kept in use, these traditions remain within reach of whoever comes next. The portraits stay on the walls. The song passes from voice to voice. Outside, a flag returns to the street.'
+      intro: 'In October 2026, the Boston branch of the Kuomintang (KMT) hosted a gathering to mark Double Tenth Day, the Republic of China’s National Day. In the meeting room, Republic of China flags hang beside American flags. People settle into folding chairs, open blue folders, and sing together. Here in America, inheritance takes the shape of a page held open, a voice joining another. What one person remembers, another can learn by ear. The portraits stay on the walls. Outside, a flag returns to the street.'
     },
     line: {
       title: 'On the Line', subject: 'Casino workers on strike / Encore Boston Harbor', cover: 61,

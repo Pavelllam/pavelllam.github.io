@@ -3,7 +3,7 @@
 Documentary photography portfolio. 102 photographs in the complete index.
 The Selected page presents three focused stories with 21 photographs in total:
 
-- A Country, Carried: ROC traditions in America (8 photographs)
+- A Country, Carried: the 2026 Double Tenth celebration at the Boston branch of the Kuomintang (KMT), marking the Republic of China’s National Day (8 photographs)
 - On the Line: the 2026 workers’ strike at Encore Boston Harbor casino in Everett, Massachusetts (7 photographs)
 - Between Stops: an essay across railway journeys (6 photographs)
 
