@@ -19,14 +19,14 @@
     line: {
       title: 'On the Line', subject: 'A nighttime picket / Encore Boston Harbor', cover: 61,
       sequence: [53,61,48,51,56,62,60],
-      deck: 'Signs rise. Drums answer. The night keeps its voice.',
-      intro: 'Outside Encore Boston Harbor, a nighttime picket moves beneath the entrance lights. Signs, drums, and passing traffic mark its rhythm. The photographs move between the gathered crowd, individual gestures, and the quieter edges of the line.'
+      deck: 'The hotel writes its name in light. The workers write by hand.',
+      intro: 'Outside Encore Boston Harbor, a white placard rises above the crosswalk. “Our team deserves five stars.” Tonight the stars are for the people on strike. A voice carries across the road through a megaphone. A drumstick blurs above a blue drum. Headlights sweep the length of the picket line. When the drummers sit down, a handwritten sign at the curb leaves the next beat to a passing driver.'
     },
     transit: {
       title: 'Between Stops', subject: 'An essay across railway journeys', cover: 29,
       sequence: [38,10,12,21,29,40],
-      deck: 'Shared carriages. Passing hours. A moment held between stops.',
-      intro: 'These photographs bring together separate railway journeys. On platforms and inside carriages, travel pauses around strangers: a glance, a lowered head, an empty seat.'
+      deck: 'For a few stops, we belong to the same hour.',
+      intro: 'On one platform, it is 6:34. The minute holds still while a train blurs past. On another journey, a passenger rests their head on folded arms, close enough for us to trace the seams of a black coat. We could travel like this for miles without knowing one another’s names. Above a row of empty seats, a window frames someone still on the platform. For a moment, they seem to be coming with us.'
     }
   };
   const storyKeys = Object.keys(stories);
