@@ -1,6 +1,6 @@
 # Pavel Hu — Here, then gone.
 
-Documentary photography portfolio. 102 photographs in the complete index.
+Documentary photography portfolio. 104 photographs in the complete index.
 The Selected page presents three focused stories with 21 photographs in total:
 
 - A Country, Carried: the 2026 Double Tenth celebration at the Boston branch of the Kuomintang (KMT), marking the Republic of China’s National Day (8 photographs)

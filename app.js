@@ -11,10 +11,15 @@
   };
   const stories = {
     roc: {
-      title: 'A Country, Carried', subject: 'Double Tenth 2026 / KMT Boston Branch', cover: 78,
-      sequence: [63,70,67,78,80,89,91,101],
-      deck: 'An ocean away, a history is still being lived.',
-      intro: 'In October 2026, the Boston branch of the Kuomintang (KMT) hosted a gathering to mark Double Tenth Day, the Republic of China’s National Day. In the meeting room, Republic of China flags hang beside American flags. People settle into folding chairs, open blue folders, and sing together. Here in America, inheritance takes the shape of a page held open, a voice joining another. What one person remembers, another can learn by ear. The portraits stay on the walls. Outside, a flag returns to the street.'
+      title: 'A Country, Carried', subject: 'Double Tenth in Boston / October 2026', cover: 78,
+      sequence: [63, 70, 103, 78, 80, 104, 91, 101],
+      deck: 'In Boston, a republic takes its place among the folding chairs.',
+      intro: 'Above the gate to Boston’s Chinatown, four gold characters speak of a world held in common. In October 2026, the Boston branch of the Kuomintang (KMT) gathered for Double Tenth, the national day of the Republic of China (ROC). Inside, beneath strings of American and ROC flags, a white sun fills the back of a shirt. A woman in pink leans over a seated man to help his hand find a sleeve.',
+      passages: {
+        78: 'In brief interviews at the gathering, some older KMT members told me they found it hard to accept the political course of Taiwan’s Democratic Progressive Party (DPP). They saw in its policies an attempt to erase the Republic of China. They also spoke of the People’s Republic of China (PRC) on the mainland as a reality they had to reckon with.',
+        80: 'For these members, the Republic of China had come to mean something increasingly distinct from China as a place on a map. Here in the United States, it had a life of its own as a political symbol and a cultural inheritance. Its name still held, for them, the democratic promise of a young republic shaped by Sun Yat-sen’s ideas.',
+        101: 'Under the Double Tenth banner, a man raises a little red camera. His picture will hold the singers. Mine holds him, too. Out on the street, a fold of the flag catches the sun. The face of the person carrying it stays in shadow.'
+      }
     },
     line: {
       title: 'On the Line', subject: 'Casino workers on strike / Encore Boston Harbor', cover: 61,
@@ -78,16 +83,19 @@
     if (renderedStory === key) return;
     const story = stories[key];
     const sequence = story.sequence.filter(id => byId(id));
+    const passages = story.passages || {};
     let gallery = '';
     for (let i = 0; i < sequence.length; i++) {
       const photo = byId(sequence[i]);
       const next = byId(sequence[i + 1]);
-      if (photo.height > photo.width && next && next.height > next.width) {
+      if (photo.height > photo.width && next && next.height > next.width && !passages[photo.id]) {
         gallery += `<div class="gallery-row portrait-pair">${figure(photo.id)}${figure(next.id)}</div>`;
         i++;
       } else {
         gallery += `<div class="gallery-row${photo.height > photo.width ? ' portrait-single' : ''}">${figure(photo.id)}</div>`;
       }
+      const passage = passages[sequence[i]];
+      if (passage) gallery += `<p class="story-passage">${escape(passage)}</p>`;
     }
     const nextKey = storyKeys[(storyKeys.indexOf(key) + 1) % storyKeys.length];
     storyView.innerHTML = `<a class="text-link story-back" href="#work">Back to selected stories</a><header class="story-heading"><p class="eyebrow">${escape(story.subject)}</p><h1 id="story-title" tabindex="-1">${escape(story.title)}</h1><p class="story-lead">${escape(story.deck)}</p><div class="story-intro"><span class="metadata">${story.sequence.length} PHOTOGRAPHS</span><p>${escape(story.intro)}</p></div></header><div class="story-gallery">${gallery}</div><nav class="story-end" aria-label="Story navigation"><a class="text-link" href="#work">Back to selected stories</a><a class="next-story" href="#story/${nextKey}"><span class="eyebrow">NEXT STORY</span><span>${escape(stories[nextKey].title)}</span></a></nav>`;
